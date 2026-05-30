@@ -1,0 +1,11 @@
+{
+  "title": "卓上ナイト配置図",
+  "archetype": "topdown_layout_arrange",
+  "interaction_model": "editable_table_objects_to_topdown_layout",
+  "primary_layout": "object_editor_with_topdown_table",
+  "result_presentation_style": "table_map_and_overlap_warning",
+  "palette_motif": "卓上ナイトネイビー",
+  "main_cta": "人が来る前で試す",
+  "intro_variant": "table_layout",
+  "ui_variant": "seating"
+}

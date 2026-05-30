@@ -1,0 +1,197 @@
+{
+  "day": "Day099",
+  "title": "Table Night Layout Composer",
+  "description": "映画、ゲーム、作業会の前に、人数・飲み物・道具から卓上の居心地よい配置を作るツール",
+  "genre": "productivity",
+  "theme": "Custom",
+  "story_summary": "人が来る少し前、卓上をどう並べれば過ごしやすいか決めたい時 / 人が来る前に、置く場所と空ける場所を決められる。",
+  "tool_name": "Table Night Layout Composer",
+  "core_action": "table_layout_compose",
+  "twist": "始まる前の卓上が、ちょうどよい余白のある小さな舞台になる。",
+  "one_sentence": "映画、ゲーム、作業会の前に、人数・飲み物・道具から卓上の居心地よい配置を作るツール",
+  "display_name_ja": "卓上ナイト配置図",
+  "purpose_line_ja": "映画、ゲーム、作業会の前に、人数・飲み物・道具から卓上の居心地よい配置を作るツールです。",
+  "use_case_line_ja": "人が来る少し前、卓上をどう並べれば過ごしやすいか決めたい時に使います。",
+  "how_it_works_line_ja": "卓上配置図と危ない重なりを見る。",
+  "simple_steps_ja": [
+    "項目を入れる",
+    "追加や編集をする",
+    "結果を見る"
+  ],
+  "one_line_concept": "映画、ゲーム、作業会の前に、人数・飲み物・道具から卓上の居心地よい配置を作るツール",
+  "value_category": "雰囲気演出",
+  "target_moment": "人が来る少し前、卓上をどう並べれば過ごしやすいか決めたい時",
+  "user_pain": "飲み物、皿、ケーブル、ゲーム道具が重なり、始まってから何度も動かすことになる。",
+  "current_workaround": "なんとなく並べる、来てから動かす、写真検索、余った場所に置く。",
+  "why_this_wins": "テーブルサイズ、人数、置きたい物、こぼしたくない物、中央に残す余白を入れると、卓上配置図と危ない重なりが出る。",
+  "primary_payoff": "人が来る前に、置く場所と空ける場所を決められる。",
+  "repeat_reason": "人数、テーブル、飲み物、遊ぶ道具が毎回違うから。",
+  "first_20_seconds_flow": [
+    "テーブルサイズと人数を入れる",
+    "飲み物、皿、道具、ケーブルを追加する",
+    "卓上配置図と危ない重なりを見る"
+  ],
+  "input_model": "table_size_people_object_rows",
+  "tool_shape": "卓上レイアウトコンポーザー",
+  "practical_use_requirements": {
+    "free_input": true,
+    "sample_as_starting_point": true,
+    "user_can_add_items": true,
+    "user_can_edit_items": true,
+    "user_can_delete_items": true,
+    "result_changes_with_input": true,
+    "fixed_default_choices_only_forbidden": true
+  },
+  "output_artifact": "卓上配置図と危ない重なりタグ",
+  "empty_state_value": "2人映画セットと4人ゲームセットのサンプルを編集すると、配置図が変わる。",
+  "delight_hook": "始まる前の卓上が、ちょうどよい余白のある小さな舞台になる。",
+  "share_hook": "準備中の卓上配置として招待相手に送れる。",
+  "interaction_hook": "最初の20秒で入力に応じた結果が変わる",
+  "capture_hook": "上から見たテーブルに飲み物や道具の輪郭が置かれ、中央の余白だけ柔らかく光る画面",
+  "media_ready_score": 5,
+  "build_to_value_ratio": 4,
+  "problem_family": "small_gathering_table_layout",
+  "input_mode": "editable_object_layout_rows",
+  "interaction_pattern": "topdown_layout_arrange",
+  "output_mode": "table_layout_map",
+  "output_label": "卓上の置き場所です",
+  "visual_shape": "topdown_table_scene",
+  "emotional_payoff": "場が始まる前から整って見える",
+  "social_angle": "atmosphere",
+  "visual_hook": "上から見たテーブルに飲み物や道具の輪郭が置かれ、中央の余白だけ柔らかく光る画面",
+  "source_batch_id": "batch-093-099",
+  "family": "small_gathering_table_layout",
+  "mechanic": "topdown_layout_arrange",
+  "input_style": "editable_object_layout_rows",
+  "output_style": "table_layout_map",
+  "audience_promise": "人が来る前に、置く場所と空ける場所を決められる。",
+  "publish_hook": "テーブルサイズ、人数、置きたい物、こぼしたくない物、中央に残す余白を入れると、卓上配置図と危ない重なりが出る。",
+  "engine": "brief_locked_rows",
+  "interaction_archetype": "topdown_layout_arrange",
+  "page_archetype": "object_editor_with_topdown_table",
+  "ui_variant": "seating",
+  "intro_variant": "table_layout",
+  "interaction_model": "editable_table_objects_to_topdown_layout",
+  "primary_layout": "object_editor_with_topdown_table",
+  "result_presentation_style": "table_map_and_overlap_warning",
+  "palette_motif": "卓上ナイトネイビー",
+  "main_cta": "人が来る前で試す",
+  "input_panel_title": "人数・置きたい物・危ない物を足す",
+  "sample_panel_title": "映画の卓上で試す",
+  "guide_panel_title": "卓上余白の見どころ",
+  "hero_panel_label": "上から見た配置図",
+  "output_shape": "topdown_table_scene",
+  "state_model": "topdown_layout_arrange_state",
+  "core_loop": "editable_object_layout_rows -> topdown_layout_arrange -> table_layout_map",
+  "component_pack": "topdown_table_scene+table_layout_map",
+  "scaffold_id": "locked_brief_workbench",
+  "single_shot_text_generator": false,
+  "original_twist": "始まる前の卓上が、ちょうどよい余白のある小さな舞台になる。",
+  "original_one_sentence": "映画、ゲーム、作業会の前に、人数・飲み物・道具から卓上の居心地よい配置を作るツール",
+  "enhancement_source": "",
+  "enhancement_candidate_id": "",
+  "enhancement_adopted": false,
+  "kill_condition": [
+    "使う瞬間が一文で言えない",
+    "結果物が入力に応じて変わらない",
+    "既存ツールの見た目差分だけになる"
+  ],
+  "plan_scores": {
+    "moment_clarity": 5,
+    "value_speed": 4,
+    "workaround_advantage": 4,
+    "output_strength": 5,
+    "repeatability": 5,
+    "delight_shareability": 5,
+    "build_efficiency": 4
+  },
+  "portfolio_decision": "Pass",
+  "biggest_weakness": "前週の部屋ムード調合と近く見えるリスク",
+  "revision_note": "照明や気分ではなく、卓上の物理配置と危ない重なりに寄せて差別化する。",
+  "revise_priorities": [],
+  "adopted_next_batch_complexity": false,
+  "adopted_next_batch_components": false,
+  "adopted_next_batch_enhancement": false,
+  "next_batch_plan_source": "",
+  "next_batch_slot": null,
+  "next_batch_recommended_components": [],
+  "next_batch_recommended_enhancement": false,
+  "keywords": [
+    "雰囲気演出",
+    "卓上レイアウトコンポーザー",
+    "small_gathering_table_layout"
+  ],
+  "repo_name": "ai-dev-day-099",
+  "pages_url": "https://ryo909.github.io/ai-dev-day-099/",
+  "youtube_enabled": false,
+  "build_config": {
+    "ui_variant": "seating",
+    "intro_variant": "table_layout",
+    "interaction_model": "editable_table_objects_to_topdown_layout",
+    "primary_layout": "object_editor_with_topdown_table",
+    "result_presentation_style": "table_map_and_overlap_warning",
+    "palette_motif": "卓上ナイトネイビー",
+    "main_cta": "人が来る前で試す",
+    "input_panel_title": "人数・置きたい物・危ない物を足す",
+    "sample_panel_title": "映画の卓上で試す",
+    "guide_panel_title": "卓上余白の見どころ",
+    "hero_panel_label": "上から見た配置図",
+    "output_label": "卓上の置き場所です",
+    "theme": {
+      "a": "#355cde",
+      "b": "#7c3aed",
+      "bg": "#f4f7ff",
+      "panel": "#ffffff",
+      "ink": "#102038"
+    },
+    "fields": [
+      {
+        "key": "object",
+        "label": "置く物",
+        "placeholder": "飲み物"
+      },
+      {
+        "key": "size",
+        "label": "大きさ",
+        "placeholder": "小 / 中 / 大"
+      },
+      {
+        "key": "risk",
+        "label": "注意",
+        "placeholder": "こぼれる / ケーブル"
+      },
+      {
+        "key": "person",
+        "label": "近くの人",
+        "placeholder": "Aさん"
+      }
+    ],
+    "sample": [
+      {
+        "object": "飲み物",
+        "size": "小",
+        "risk": "こぼれる",
+        "person": "Aさん"
+      },
+      {
+        "object": "紙皿",
+        "size": "中",
+        "risk": "食べ物",
+        "person": "中央"
+      },
+      {
+        "object": "ゲーム札",
+        "size": "大",
+        "risk": "広げる",
+        "person": "全員"
+      },
+      {
+        "object": "充電ケーブル",
+        "size": "中",
+        "risk": "ケーブル",
+        "person": "Bさん"
+      }
+    ],
+    "options": {}
+  }
+}

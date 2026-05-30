@@ -1,0 +1,22 @@
+{
+  "day": "Day099",
+  "title": "卓上ナイト配置図",
+  "purpose_line_ja": "映画、ゲーム、作業会の前に、人数・飲み物・道具から卓上の居心地よい配置を作るツールです。",
+  "use_case_line_ja": "人が来る少し前、卓上をどう並べれば過ごしやすいか決めたい時に使います。",
+  "input_panel_title": "人数・置きたい物・危ない物を足す",
+  "input_label": "table_size_people_object_rows",
+  "start_sample": "飲み物 / 小 | 紙皿 / 中 | ゲーム札 / 大 | 充電ケーブル / 中",
+  "how_it_works_line_ja": "卓上配置図と危ない重なりを見る。",
+  "main_cta": "人が来る前で試す",
+  "output_label": "卓上の置き場所です",
+  "output_preview_sample": "上から見たテーブルに飲み物や道具の輪郭が置かれ、中央の余白だけ柔らかく光る画面",
+  "output_preview_result": "卓上配置図と危ない重なりタグ",
+  "result_object_label": "上から見た配置図",
+  "preview_tokens": [
+    "卓上レイアウトコンポーザー",
+    "雰囲気演出",
+    "卓上配置図と危ない重なりタグ"
+  ],
+  "ui_variant": "seating",
+  "palette_motif": "卓上ナイトネイビー"
+}
